@@ -1,0 +1,12 @@
+LAIZA LIRIO — PRIMEIRA VERSÃO DO SITE
+
+1. Extraia o ZIP inteiro. Abra index.html no navegador para visualizar.
+2. config.js concentra preço (37), checkout, vídeo, suporte, prazo de acesso, garantia, coleções e depoimentos.
+3. style.css controla fontes, cores, layout e responsividade. index.html contém as seções e textos.
+4. As imagens WebP estão em assets/blue. O pacote inclui os 57 arquivos originais convertidos para web. A galeria apresenta as páginas 5 a 57; as primeiras quatro são capa e guia. A contagem 57 segue a apresentação comercial fornecida; valide se os 57 arquivos são todos artes comercializáveis antes da publicação.
+5. Para adicionar uma coleção, copie o objeto em collections, configure capa, imagens, quantidade, descrição e status. Os placeholders podem ser ocultados com upcoming:false.
+6. Para publicar em hospedagem estática, envie index.html, config.js, script.js, style.css e a pasta assets ao diretório público. Não substitua uma instalação WordPress existente sem backup. Este pacote é um site estático, não um tema WordPress.
+7. Antes de publicar: configure checkout, VSL (MP4 ou URL de incorporação), condições de acesso e garantia, suporte, redes sociais, compatibilidade com Canva gratuito e páginas legais. O checkout está desativado enquanto não configurado; depoimentos fictícios não são exibidos. A fonte externa Google Fonts tem fallback local. Não há área de membros nem processamento de pagamento neste pacote; dependem da plataforma escolhida.
+8. O floral foi recortado da identidade enviada. Mockups são composições HTML/CSS com artes reais. A comparação antes/depois é ilustrativa. Os textos são propostas iniciais.
+
+V2: Carrossel principal: procure CARROSSEL PRINCIPAL no index.html. Copie uma tag <img> e altere src e alt. Guarde novas imagens em assets. O carrossel avança automaticamente a cada 2,8 segundos, tem controles e aceita deslizar no celular. A seção Para quem é esse pack substitui a seção da poltrona.
